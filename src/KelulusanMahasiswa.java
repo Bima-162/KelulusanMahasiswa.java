@@ -22,6 +22,7 @@ public class KelulusanMahasiswa {
         System.out.println("\n=== Hasil Kelulusan ===");
         System.out.println("Nama   : " + nama);
         System.out.println("Status : " + status);
+        System.out.println("anjing");
 
         scanner.close();
     }
